@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #061227;
+  --color-surface: #0d1d3a;  --color-foreground: #f6f4ee;
+  --color-muted: #b3bdd1;
+  --color-primary: #f2c155;
+  --color-primary-foreground: #061227;
+  --font-sans: "Vazirmatn Variable", Tahoma, sans-serif;
+}
+
+:root { color-scheme: dark; }
+
+body {
+  @apply bg-background font-sans leading-8 text-foreground;
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p, li { text-wrap: pretty; }
